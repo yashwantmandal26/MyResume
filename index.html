@@ -128,15 +128,15 @@
             </article>
 
             <article class="stat-card reveal" data-tilt>
-              <span class="stat-number" data-target="91.14" data-decimals="2">0.00</span>
+              <span class="stat-number" data-target="91.59" data-decimals="2">0.00</span>
               <span class="stat-suffix">%</span>
-              <p>Accuracy achieved on code-mixed Hinglish sentiment analysis.</p>
+              <p>Accuracy achieved on code-mixed Hinglish sentiment analysis (v2.0).</p>
             </article>
 
             <article class="stat-card reveal" data-tilt>
-              <span class="stat-number" data-target="3" data-decimals="0">0</span>
-              <span class="stat-suffix">Flagship Builds</span>
-              <p>Across explainable AI, NLP, and high-utility product design.</p>
+              <span class="stat-number" data-target="11" data-decimals="0">0</span>
+              <span class="stat-suffix">Major Projects</span>
+              <p>Across AI/ML, Android, Windows desktop utilities, and modern web apps.</p>
             </article>
 
             <article class="stat-card reveal" data-tilt>
@@ -227,15 +227,45 @@
       <section id="projects" class="section container">
         <div class="section-heading reveal">
           <span class="section-tag">Featured Work</span>
-          <h2>Projects that blend technical depth with usable interfaces.</h2>
+          <h2>Projects spanning AI/ML, Android, Windows utilities, and web engineering.</h2>
           <p>
-            Each build reflects a different side of my profile: explainable computer
-            vision, language intelligence for real-world input, and product-oriented
-            web engineering.
+            A curated lineup pulled from my GitHub repositories alongside my core ML
+            work: explainable AI, multi-agent systems, native mobile apps, desktop
+            hardware tooling, and full-stack web applications.
           </p>
         </div>
 
         <div class="project-grid">
+          <article class="project-card reveal featured" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">NLP &middot; Flagship</span>
+              <span class="project-date">Oct 2024 - Oct 2026</span>
+            </div>
+            <h3>Hinglish Sentiment Analysis</h3>
+            <p class="project-copy">
+              A code-mixed Hindi-English NLP pipeline (v2.0) tuned for real online
+              language: transliterated Hindi, greeting detection, negation handling,
+              emoji cues, and sarcasm awareness.
+            </p>
+            <ul class="project-points">
+              <li>Improved overall sentiment classification accuracy to 91.59% with 5-epoch transformer fine-tuning.</li>
+              <li>Boosted greeting accuracy from 60% to 95% and sarcasm detection from 75% to 90%.</li>
+              <li>Normalized transliteration variations and expanded Hinglish vocabulary for noisy text.</li>
+              <li>Packaged with a clean web UI, FastAPI-ready pipeline, and full documentation.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>Python</span>
+              <span>MuRIL</span>
+              <span>BERT</span>
+              <span>FastAPI</span>
+              <span>NLP</span>
+              <span>Deep Learning</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/hinglish-sentiment-analysis" target="_blank" rel="noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+
           <article class="project-card reveal" data-tilt>
             <div class="project-topline">
               <span class="project-chip">Computer Vision</span>
@@ -244,13 +274,12 @@
             <h3>Deepfake Image Detection</h3>
             <p class="project-copy">
               An explainable image forensics pipeline that detects manipulation and
-              visualizes suspicious regions instead of hiding everything behind a
-              single prediction score.
+              visualizes suspicious regions instead of returning an opaque score.
             </p>
             <ul class="project-points">
               <li>Built a hybrid PyTorch model with an EfficientVit-B0 backbone and a U-Net decoder.</li>
               <li>Reached 0.92 AUC on a specialized Indian dataset.</li>
-              <li>Generated anomaly heatmaps to help users understand why an image was flagged.</li>
+              <li>Generated anomaly heatmaps to explain why an image was flagged.</li>
               <li>Deployed the experience as an accessible Streamlit web app.</li>
             </ul>
             <div class="tech-stack">
@@ -263,55 +292,253 @@
             </div>
           </article>
 
-          <article class="project-card reveal featured" data-tilt>
+          <article class="project-card reveal" data-tilt>
             <div class="project-topline">
-              <span class="project-chip">NLP</span>
-              <span class="project-date">Oct 2024 - Sep 2025</span>
+              <span class="project-chip">Multi-Agent AI</span>
+              <span class="project-date">Apr 2026 - Oct 2026</span>
             </div>
-            <h3>Hinglish Sentiment Analysis</h3>
+            <h3>Samarth Jharkhand</h3>
             <p class="project-copy">
-              A code-mixed NLP system tuned for the messiness of real online language:
-              transliterated Hindi, emoji cues, and informal sarcasm hints.
+              An intelligent multi-agent platform helping rural citizens discover,
+              verify, and understand government welfare schemes through guided Q&amp;A.
             </p>
             <ul class="project-points">
-              <li>Delivered 91.14% accuracy on Hinglish sentiment classification.</li>
-              <li>Normalized transliteration variations to improve consistency across noisy text.</li>
-              <li>Incorporated emoji-based and basic sarcasm-aware cues into the pipeline.</li>
-              <li>Improved results beyond baseline multilingual models on contextual sentiment signals.</li>
+              <li>Architected modular orchestrator, RAG retrieval, eligibility scoring, and what-if simulation engines.</li>
+              <li>Powered by FastAPI, async SQLite, and Gemini LLM integration with document guidance.</li>
+              <li>Built a responsive Next.js &amp; TypeScript frontend for accessible scheme exploration.</li>
             </ul>
             <div class="tech-stack">
               <span>Python</span>
-              <span>NLP</span>
-              <span>MuRIL</span>
-              <span>BERT</span>
-              <span>Deep Learning</span>
-              <span>Transliteration</span>
+              <span>FastAPI</span>
+              <span>Gemini AI</span>
+              <span>RAG</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/SamarthJHARKHAND" target="_blank" rel="noreferrer">GitHub Repo</a>
             </div>
           </article>
 
           <article class="project-card reveal" data-tilt>
             <div class="project-topline">
-              <span class="project-chip">Product Engineering</span>
-              <span class="project-date">May 2025 - Oct 2025</span>
+              <span class="project-chip">Android App</span>
+              <span class="project-date">Sep 2026 - Dec 2026</span>
+            </div>
+            <h3>AllRounderPlayer</h3>
+            <p class="project-copy">
+              An ad-free, all-in-one Android entertainment hub uniting movie/series
+              discovery, a local video player, and online/offline music streaming (v3.7.3).
+            </p>
+            <ul class="project-points">
+              <li>Built with 100% Jetpack Compose, Kotlin 2.0+, and modern Android Jetpack architecture.</li>
+              <li>Dual playback engine using Media3 ExoPlayer with automatic LibVLC fallback.</li>
+              <li>Includes JioSaavn/YouTube Music integration, offline library support, and in-app GitHub updates.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>Kotlin</span>
+              <span>Jetpack Compose</span>
+              <span>Media3 ExoPlayer</span>
+              <span>LibVLC</span>
+              <span>Android</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/AllRounderPlayer" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="project-link secondary" href="https://yashwantmandal26.github.io/AllRounderPlayer/" target="_blank" rel="noreferrer">App Page</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Android Utility</span>
+              <span class="project-date">Dec 2026</span>
+            </div>
+            <h3>YFileManager</h3>
+            <p class="project-copy">
+              A modern Android file manager focused on fast dual-pane workflows,
+              smart storage cleanup, media compression, and archive management (v1.1.3).
+            </p>
+            <ul class="project-points">
+              <li>Dual-pane browsing, search, copy/move, batch rename, and local Wi-Fi file sharing.</li>
+              <li>Groups exact duplicate and visually similar photos plus older screenshots for safe cleanup.</li>
+              <li>Measures JPEG compression savings (78/84/90 quality) before applying, with ZIP preview &amp; extraction.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>Kotlin</span>
+              <span>Jetpack Compose</span>
+              <span>Android 8.0+</span>
+              <span>ZIP</span>
+              <span>Wi-Fi Share</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/YFileManager" target="_blank" rel="noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Field Utility &middot; Android</span>
+              <span class="project-date">Oct 2026 - Dec 2026</span>
+            </div>
+            <h3>Poshan Photo Print</h3>
+            <p class="project-copy">
+              An offline-first Android app built for Anganwadi and Poshan Abhiyaan
+              workers to organize GPS-stamped field photos into print-ready A4 PDF reports.
+            </p>
+            <ul class="project-points">
+              <li>Automatically extracts GPS/EXIF date stamps offline and sorts photos chronologically.</li>
+              <li>Fluid Jetpack Compose UI with drag-and-drop reordering, zoom viewer, and smart auto-cropping.</li>
+              <li>Multiple A4 layout presets plus WhatsApp Mode high-compression PDF export (&lt;400 KB).</li>
+            </ul>
+            <div class="tech-stack">
+              <span>Kotlin</span>
+              <span>Jetpack Compose</span>
+              <span>EXIF/GPS</span>
+              <span>PDF Generation</span>
+              <span>Offline-First</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/PoshanPhotoPrint" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="project-link secondary" href="https://yashwantmandal26.github.io/PoshanPhotoPrint/" target="_blank" rel="noreferrer">App Page</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Windows Desktop</span>
+              <span class="project-date">Oct 2026 - Dec 2026</span>
+            </div>
+            <h3>GTBOOK Essentials</h3>
+            <p class="project-copy">
+              An offline Windows control center for Infinix GTBook laptops unifying
+              hardware controls, cooling, GPU switching, RGB lighting, and diagnostics (v2.1.22).
+            </p>
+            <ul class="project-points">
+              <li>Manages performance modes, fan/cooling settings, GPU mode selector, and battery health details.</li>
+              <li>Features 4-zone keyboard &amp; rear bar lighting with Screen Sync Zones and background tray shortcuts.</li>
+              <li>Rebuilt in C# as the lightweight offline successor to the Python v5.0.0 Control Center toolkit.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>C#</span>
+              <span>Windows</span>
+              <span>PowerShell</span>
+              <span>Hardware Telemetry</span>
+              <span>RGB Sync</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/GTBookEssentials" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="project-link secondary" href="https://github.com/yashwantmandal26/Infinix-GT-Book-Custom-Control-Center" target="_blank" rel="noreferrer">Python v5</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Systems &middot; C++</span>
+              <span class="project-date">Oct 2026 - Dec 2026</span>
+            </div>
+            <h3>TrafficMonitorPlus</h3>
+            <p class="project-copy">
+              A lightweight Windows taskbar system monitor displaying live network
+              speeds, CPU/RAM/GPU telemetry, temperatures, and storage info (v2.0.8).
+            </p>
+            <ul class="project-points">
+              <li>Built in native C++ with CMake and Inno Setup installer for minimal system overhead.</li>
+              <li>Interactive Quick Panel surfaces live per-app network traffic and top active processes.</li>
+              <li>Tracks daily upload/download totals, GPU/CPU temperatures, and RAM usage directly on the taskbar.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>C++</span>
+              <span>CMake</span>
+              <span>Windows API</span>
+              <span>Networking</span>
+              <span>Telemetry</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/TrafficMonitorPlus" target="_blank" rel="noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Desktop Media App</span>
+              <span class="project-date">Dec 2026</span>
+            </div>
+            <h3>MyCinema</h3>
+            <p class="project-copy">
+              A Windows local media library and player for movies, TV shows, and videos
+              powered by native mpv playback and a local SQLite catalog.
+            </p>
+            <ul class="project-points">
+              <li>Recursively scans folders, groups series into seasons, and persists Continue Watching progress.</li>
+              <li>Native mpv engine handles HEVC, audio/subtitle tracks, PiP, and seek previews.</li>
+              <li>Supports optional TMDB metadata/artwork, YouTube subscriptions, and PeerJS Watch Together rooms.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>TypeScript</span>
+              <span>Electron</span>
+              <span>React</span>
+              <span>mpv</span>
+              <span>SQLite</span>
+              <span>PeerJS</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/MyCinema2" target="_blank" rel="noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Web &middot; PWA</span>
+              <span class="project-date">May 2025 - Dec 2026</span>
             </div>
             <h3>Website Organiser (PWA)</h3>
             <p class="project-copy">
-              A smart bookmark manager designed like a real app, with offline readiness,
-              clean interaction details, and content moderation built in.
+              A customizable glassmorphic bookmark dashboard with smart search, sound
+              interactions, Firebase cloud sync, and offline Progressive Web App support.
             </p>
             <ul class="project-points">
-              <li>Built real-time sync with Firebase Firestore plus local offline support.</li>
-              <li>Created drag-and-drop workflows, context menus, and dark or light UI states.</li>
-              <li>Added admin authentication and keyword-based unsafe content moderation.</li>
-              <li>Optimized performance with efficient DOM handling in vanilla JavaScript.</li>
+              <li>Real-time sync with Firebase Firestore alongside full local offline readiness.</li>
+              <li>Features Ctrl/Cmd+K smart search, 12 category icons, and customizable hover/click sound effects.</li>
+              <li>Adaptive Light, Dark, and Solid Dark modes with reduced-motion and layout preferences.</li>
             </ul>
             <div class="tech-stack">
-              <span>HTML</span>
-              <span>CSS</span>
               <span>JavaScript</span>
               <span>Firebase</span>
               <span>PWA</span>
-              <span>UI Design</span>
+              <span>CSS Glassmorphism</span>
+              <span>HTML</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/WebsiteOrganiser" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="project-link secondary" href="https://websiteorganiser2.web.app" target="_blank" rel="noreferrer">Live App</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-topline">
+              <span class="project-chip">Web Platform</span>
+              <span class="project-date">May 2026 - Oct 2026</span>
+            </div>
+            <h3>OpenInfra</h3>
+            <p class="project-copy">
+              An open-source India infrastructure accountability portal designed to
+              monitor public project performance, financial efficiency, and safety records.
+            </p>
+            <ul class="project-points">
+              <li>Built with Next.js 15 App Router, TypeScript, Tailwind CSS, and ShadCN UI components.</li>
+              <li>Introduces a "Ground Reality" toggle linking project sheets straight to live satellite/traffic views.</li>
+              <li>Structured with a modular data engine ready for real-time public API integration.</li>
+            </ul>
+            <div class="tech-stack">
+              <span>TypeScript</span>
+              <span>Next.js 15</span>
+              <span>React</span>
+              <span>Tailwind CSS</span>
+              <span>ShadCN UI</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/yashwantmandal26/OpenInfra" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a class="project-link secondary" href="https://open-infra.vercel.app" target="_blank" rel="noreferrer">Live Demo</a>
             </div>
           </article>
         </div>
@@ -410,7 +637,7 @@
               </div>
               <p>MCA</p>
               <div class="timeline-meta">
-                <span>CGPA: 7.02</span>
+                <span>CGPA: 7.98</span>
                 <span>Vellore, Tamil Nadu</span>
               </div>
             </div>
@@ -542,7 +769,6 @@
 
     <footer class="site-footer container">
       <p>Portfolio website for Yashwant Mandal.</p>
-      <p><span id="year"></span> | Professional liquid-glass inspired interface</p>
     </footer>
   </div>
 
